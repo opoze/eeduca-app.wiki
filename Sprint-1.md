@@ -22,4 +22,3 @@ Demorados para definir os papeis de cada participante para as tarefas da semana.
  
 ### O que vamos fazer para melhorar?
 Já no segundo Sprint e para os próximos, vamos definir os papéis e responsabilidades de cada participante na abertura do Sprint. A definição da rotação do Scrum Master também já foi definida para os próximos Sprints no canal do grupo no Slack.
-
