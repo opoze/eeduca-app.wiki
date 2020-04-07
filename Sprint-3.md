@@ -11,7 +11,7 @@ Na Sprint 3 foi definido o CANVAS MVP, o Sequenciamento de Funcionalidades, o Do
 * [Product Backlog]()
 * [Mapa de Funcionalidades]()
 
-##Vídeo
+## Vídeo
 [Este vídeo]() mostra de forma sucinta o que foi produzido durante o sprint, com comentários do Scrum Master.
 
 ## Retrospectiva
