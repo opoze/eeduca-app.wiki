@@ -2,7 +2,7 @@
 
 ## Scrum Master - Rodrigo Gollo
 
-Na Sprint 3 foi definido o CANVAS MVP, o Sequenciamento de Funcionalidades, o Documento de Arquitetura do Sistema (DAS), o Product Backlog e foi atualizado o Mapa de Funcionalidades.
+Na Sprint 3 foi definido o CANVAS MVP, o Sequenciamento de Funcionalidades, o Documento de Arquitetura do Sistema (DAS) e o Product Backlog, assim como a atualização o Mapa de Funcionalidades.
 
 ## Artefatos
 * [CANVAS MVP]()
