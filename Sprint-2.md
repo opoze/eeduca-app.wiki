@@ -16,9 +16,12 @@ Na Sprint 2 produzidos a visão do produto, o mapa de funcionalidades inicial e 
 
 ## Retrospectiva
 ### O que foi bem?
-
+Acertamos na definição dos papéis desde o início da sprint.
+Cada aluno se comprometeu e fez o esperado.
+Ferramentas de de auxílio escolhidas foram ajudara,.
 
 ### O que não foi bem?
-
+Não tivemos problemas. Talvez um pouco da organização do material e artefatos para ajudar a avaliação do professor.
  
 ### O que vamos fazer para melhorar?
+Adotar práticas de rituais apresentadas no general pela professora, deixando na wiki do projeto.
