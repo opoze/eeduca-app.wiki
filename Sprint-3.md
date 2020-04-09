@@ -17,7 +17,10 @@ Na Sprint 3 foi definido o CANVAS MVP, o Sequenciamento de Funcionalidades, o Do
 
 ## Retrospectiva
 ### O que foi bem?
+Conseguimos resolver todas as tarefas, mesmo envolvendo todo o time e não tarefas individuais.
 
 ### O que não foi bem?
- 
+Sem problemas específicos, porém a organização geral dos afazeres pode melhorar.
+
 ### O que vamos fazer para melhorar?
+Continuar no mesmo ritmo conversando em grupo e ajudando uns aos outros.
