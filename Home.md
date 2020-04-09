@@ -5,4 +5,4 @@ Aqui vamos concentrar todos os artefatos produzidos ao longo dos sprints, bem co
 ## Sprints
 * [Sprint 1](https://github.com/opoze/eeduca-app/wiki/Sprint-1)
 * [Sprint 2](https://github.com/opoze/eeduca-app/wiki/Sprint-2)
-* Sprint 3 - Em desenvolvimento
+* [Sprint 3](https://github.com/opoze/eeduca-app/wiki/Sprint-3)
