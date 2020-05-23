@@ -9,7 +9,7 @@ Os artefatos produzidos neste sprint estão documentados nos repositórios do pr
 * [back-end](https://github.com/opoze/eeduca-api/tree/develop_lucas)
 
 ## Vídeo
-[Este vídeo]() mostra de forma sucinta o que foi produzido durante o sprint, com comentários do Scrum Master.
+[Este vídeo](https://youtu.be/1NeBmJbDUSg) mostra de forma sucinta o que foi produzido durante o sprint, com comentários do Scrum Master.
 
 ## Retrospectiva
 ### O que foi bem?
