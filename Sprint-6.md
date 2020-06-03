@@ -11,7 +11,7 @@ Os artefatos produzidos neste sprint estão documentados nos repositórios do pr
 * [telas desenvolvidas](https://drive.google.com/drive/folders/11geX8Ar1cDXnmbzBcyeKee8vlFmKySWT?usp=sharing)
 
 ## Vídeo
-[Este vídeo]() mostra de forma sucinta o que foi produzido durante o sprint, com comentários do Scrum Master.
+[Este vídeo](https://youtu.be/sZSnLAyxVJs) mostra de forma sucinta o que foi produzido durante o sprint, com comentários do Scrum Master.
 
 ## Retrospectiva
 ### O que foi bem?
